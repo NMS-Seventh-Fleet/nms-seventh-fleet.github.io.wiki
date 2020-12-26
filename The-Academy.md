@@ -18,6 +18,19 @@ We are an elite team of U.S. Space Force Guardians known as the Seventh Fleet. W
 |2800  | Destiny | Darkness sweeps the galaxy.
 |3400  | No Man's Sky | A new hope.
 
+# Captain's Log
+
+Updating the captain's log is easy and fun! Here are some tips!
+
+- Log the date as the real date played but instead of "2020" use "3420" or whatever the appropriate date is per the timeline above. 
+
+- When writing you can either do you own story in your own part of the galaxy or participate with other players by writing stories that complement their stories. Example:
+- - Player 1 logs that he is trapped on a planet.
+- - Player 2 launches a rescue mission for player 1
+- - Player 3 is doing his own exploring and logging elsewhere.
+
+- If you would like to establish a "fleet mission" or side mission just update the missions page. So that the other players can see the story lines that are in progress at a glance.
+
 # Navigation
 
 After a lot of thought and discussion, the team decided to stick with portal coordinates as the primary navigation because:
