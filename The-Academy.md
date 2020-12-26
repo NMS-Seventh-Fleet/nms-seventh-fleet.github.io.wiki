@@ -1,6 +1,6 @@
 
 # Back Story
-We are an elite team of U.S. Space Force Guardians known as the Seventh Fleet. We create order out of chaos and are trained to operate on and off planet.
+We are an elite team of fictional U.S. Space Force Guardians known as the Seventh Fleet. We create order out of chaos and are trained to operate on and off planet.
 
 
 # Timeline 
